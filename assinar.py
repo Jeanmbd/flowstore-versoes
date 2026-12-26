@@ -33,7 +33,7 @@ def assinar(texto, arquivo_da_chave, senha, publica):
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
     if not arquivo_da_chave or not senha:
-        sys.exit('Falta CHAVE ou SENHA no cofre "publicar".')
+        sys.exit('Falta CHAVE ou SENHA no cofre "Publicar".')
     try:
         chave = json.loads(arquivo_da_chave.lstrip('\ufeff'))
         formato = chave['formato']

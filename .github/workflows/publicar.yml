@@ -24,7 +24,7 @@ jobs:
   publicar:
     needs: conferir
     runs-on: ubuntu-24.04
-    environment: publicar
+    environment: Publicar
     permissions:
       contents: write
       actions: read
@@ -36,8 +36,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: O cofre pede aprovação?
         run: |
-          gh api "repos/$GH_REPO/environments/publicar" --jq '.protection_rules[].type' | grep -qx required_reviewers \
-            || { echo '::error::O cofre "publicar" está sem a aprovação obrigatória. Nada foi publicado.'; exit 1; }
+          gh api "repos/$GH_REPO/environments/Publicar" --jq '.protection_rules[].type' | grep -qx required_reviewers \
+            || { echo '::error::O cofre "Publicar" está sem a aprovação obrigatória. Nada foi publicado.'; exit 1; }
       - name: Preparar
         run: python3 -c 'import cryptography' 2>/dev/null || { sudo apt-get update -q && sudo apt-get install -qy python3-cryptography; }
       - name: Assinar
