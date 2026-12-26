@@ -1,0 +1,59 @@
+# Assina e publica a versão que está em pendente/. O trabalho "publicar" só começa depois que o
+# dono aprova, e é só então que o GitHub abre o cofre com a chave.
+name: Publicar versão
+on:
+  push:
+    branches: [claude/project-thread-sy8u2c]
+    paths: ['pendente/**']
+  workflow_dispatch:
+concurrency: publicar
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-24.04
+    outputs:
+      versao: ${{ steps.c.outputs.versao }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        run: |
+          versao=$(python3 assinar.py)
+          echo "versao=$versao" >> "$GITHUB_OUTPUT"
+          { echo "## Versão $versao"; python3 -c "import json; [print('-', n) for n in json.load(open('pendente/para-assinar.json'))['novidades']]"; } >> "$GITHUB_STEP_SUMMARY"
+  publicar:
+    needs: conferir
+    runs-on: ubuntu-24.04
+    environment: publicar
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      VERSAO: ${{ needs.conferir.outputs.versao }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: O cofre pede aprovação?
+        run: |
+          gh api "repos/$GH_REPO/environments/publicar" --jq '.protection_rules[].type' | grep -qx required_reviewers \
+            || { echo '::error::O cofre "publicar" está sem a aprovação obrigatória. Nada foi publicado.'; exit 1; }
+      - name: Preparar
+        run: python3 -c 'import cryptography' 2>/dev/null || { sudo apt-get update -q && sudo apt-get install -qy python3-cryptography; }
+      - name: Assinar
+        env:
+          CHAVE: ${{ secrets.CHAVE }}
+          SENHA: ${{ secrets.SENHA }}
+        run: python3 assinar.py assinar
+      - name: Publicar
+        run: |
+          # Rascunho até os dois arquivos subirem: uma loja nunca vê a versão pela metade.
+          gh release create "v$VERSAO" "pendente/FlowStore-$VERSAO.exe" pendente/versao.txt --draft \
+            --target "$GITHUB_SHA" --title "FlowStore $VERSAO" --notes-file pendente/novidades.md
+          gh release edit "v$VERSAO" --draft=false --latest
+      - name: Baixar como uma loja
+        run: |
+          base="https://github.com/$GH_REPO/releases"
+          curl -fsSL --retry 5 --retry-all-errors -o /tmp/versao.txt "$base/latest/download/versao.txt"
+          curl -fsSL --retry 5 --retry-all-errors -o /tmp/i.exe "$base/download/v$VERSAO/FlowStore-$VERSAO.exe"
+          cmp /tmp/versao.txt pendente/versao.txt; cmp /tmp/i.exe "pendente/FlowStore-$VERSAO.exe"
