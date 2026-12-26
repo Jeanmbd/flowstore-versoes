@@ -1,11 +1,12 @@
 {
-  "versao": "3.1.1",
-  "arquivo": "FlowStore-3.1.1.exe",
-  "tamanho": 26740829,
-  "sha256": "4e131da883dca57a506a610003e0f9091ee9ff86870962d6255aa80dc6ae9d3d",
+  "versao": "3.1.2",
+  "arquivo": "FlowStore-3.1.2.exe",
+  "tamanho": 26768780,
+  "sha256": "e2ea37d8315f06b40601cf764b4d41e277c1bb439bf9e36029a580e3538a77b2",
   "novidades": [
-    "Assistente de IA mais rápido: quando o Google demora, o sistema tenta outro caminho sozinho.",
-    "Assistente de IA: a lista dos mais vendidos em quantidade agora sai certa em lojas com muitos produtos.",
-    "Tela Atualização do sistema: a lista de computadores ocupa a tela toda, e o aviso ficou mais claro."
+    "Atualização do sistema: agora abre em uma janela pequena.",
+    "Durante a atualização, uma barra e uma lista mostram o que já foi feito. Aparece a partir da próxima atualização.",
+    "Cada item dos menus da retaguarda agora tem o seu ícone.",
+    "Assistente de IA: as respostas voltaram a aparecer, e ele agora abre em uma janela pequena, no botão Perguntar."
   ]
 }
