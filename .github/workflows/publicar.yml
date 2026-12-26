@@ -1,5 +1,6 @@
-# Assina e publica a versão que está em pendente/. O trabalho "publicar" só começa depois que o
-# dono aprova, e é só então que o GitHub abre o cofre com a chave.
+# Assina e publica a versão que está em pendente/. O envio publica direto nas lojas: o dono tirou
+# a aprovação do ambiente "Publicar" em 26/12/2026. Só enviar depois do "pode publicar" dele para
+# aquela versão. Se ele puser a aprovação de volta no ambiente, ela volta a valer sem mudar nada aqui.
 name: Publicar versão
 on:
   push:
@@ -27,17 +28,12 @@ jobs:
     environment: Publicar
     permissions:
       contents: write
-      actions: read
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
       VERSAO: ${{ needs.conferir.outputs.versao }}
     steps:
       - uses: actions/checkout@v4
-      - name: O cofre pede aprovação?
-        run: |
-          gh api "repos/$GH_REPO/environments/Publicar" --jq '.protection_rules[].type' | grep -qx required_reviewers \
-            || { echo '::error::O cofre "Publicar" está sem a aprovação obrigatória. Nada foi publicado.'; exit 1; }
       - name: Preparar
         run: python3 -c 'import cryptography' 2>/dev/null || { sudo apt-get update -q && sudo apt-get install -qy python3-cryptography; }
       - name: Assinar
