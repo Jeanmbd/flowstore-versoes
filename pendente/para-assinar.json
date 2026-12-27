@@ -1,17 +1,15 @@
 {
-  "versao": "3.1.4",
-  "arquivo": "FlowStore-3.1.4.exe",
-  "tamanho": 29145051,
-  "sha256": "cacdddf68b92abec3c7ddc439d7b13f6f6e99e41e17f0dec2790ad389c89f5a7",
+  "versao": "3.1.5",
+  "arquivo": "FlowStore-3.1.5.exe",
+  "tamanho": 29355947,
+  "sha256": "ff69f53f9ff8377e54f81cf116a41086f017606d9a8b935c4c82a8b923d5e759",
   "novidades": [
-    "Caixa mais seguro: apertar F12 ou Enter duas vezes não conclui mais a venda sozinho, e o sistema avisa antes de você perder a contagem do caixa. Não dá mais para devolver duas vezes o mesmo item quando o servidor está fora.",
-    "Produto ou cliente excluído não trava mais o envio das vendas dos caixas. Se o servidor reiniciar, a retaguarda volta sozinha.",
-    "Backup de duas em duas horas. Para voltar a loja a um backup, use Restaurar backup, no menu Iniciar do servidor.",
-    "Conciliar banco: em Financeiro, importe o extrato do banco (arquivo OFX) e o sistema mostra o que já bate com as suas contas.",
-    "Cadastros novos: funcionários, grupos de clientes, transportadoras, categorias dentro de categorias, lugares na loja, contas e bancos, tipos de despesa e contas que se repetem.",
-    "Relatórios com folha nova para imprimir. Em Editar desenho você muda a folha do seu jeito. Mês a mês e Estoque físico e fiscal abrem bem mais rápido.",
-    "Escolha quais colunas aparecem em cada lista e arraste os títulos para mudar a ordem. O botão fica no canto direito dos títulos.",
-    "Em Alterar preços, Mudar vários de uma vez agora deixa escolher a categoria, a marca, o fornecedor ou o grupo ali mesmo. SPED Fiscal e SINTEGRA agora ficam no menu Fiscal.",
-    "Mais segurança: a cópia do backup no outro computador pode ficar protegida por um código (Configurações, Backup e atualização). A liberação de desconto vale só para a venda como ela estava. Senhas novas precisam de pelo menos 8 letras ou números, ou 10 para administrador."
+    "Modo escuro: um clique no botão do menu troca de claro para escuro na hora. No caixa, o botão fica no alto da tela.",
+    "Entrada de nota em tela cheia, em três passos: Produtos, Pagamento, Conferir e confirmar. Antes de confirmar, o sistema mostra tudo o que vai acontecer.",
+    "Painel de estoque mais simples: Na loja mostra o que há na prateleira, o que está acabando e quanto vende por mês. Pelas notas mostra o estoque para o contador.",
+    "Etiquetas: 14 modelos para gôndola, produto e cartaz, também em folha A4, e a quantidade é digitada na própria lista.",
+    "Mensagens novas, mais claras: primeiro o que aconteceu, depois o que fazer.",
+    "Inscrição estadual com três opções: contribuinte, isento e não contribuinte, para clientes, fornecedores e a empresa.",
+    "Mais proteção: o histórico do estoque e das alterações não pode mais ser apagado por fora do sistema, e a tela do certificado permite deixá-lo só para o seu usuário do Windows."
   ]
 }
