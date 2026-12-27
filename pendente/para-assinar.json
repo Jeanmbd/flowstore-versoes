@@ -1,10 +1,10 @@
 {
-  "versao": "3.1.6",
-  "arquivo": "FlowStore-3.1.6.exe",
-  "tamanho": 29442263,
-  "sha256": "45075729159cf0a9298eb1632eaed85f52e3a4ef4e86db43e83157b8ef072a84",
+  "versao": "3.1.7",
+  "arquivo": "FlowStore-3.1.7.exe",
+  "tamanho": 29444755,
+  "sha256": "02381d4d1c378973171132c29e48f58b75b3729f37b37c3e1f407afb586ac859",
   "novidades": [
-    "Pasta do sistema organizada: o que estava solto em C:\\SistemaLoja agora fica em seis pastas, e os backups ficam separados por mês. Quem já usa não precisa fazer nada: o sistema arruma sozinho quando a loja estiver fechada.",
-    "Assistente: às vezes a pergunta falhava por um erro no envio da chave. Corrigido."
+    "Contar estoque: tela nova. O produto lido aparece com foto e nome antes de você dizer quantos há, e dá para ver o que está faltando, o que está sobrando e o que ninguém contou ainda.",
+    "Alterar preços: o Histórico agora abre no produto escolhido e mostra todos os preços que ele já teve, inclusive os mudados no cadastro ou na entrada da nota."
   ]
 }
