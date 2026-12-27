@@ -1,15 +1,10 @@
 {
-  "versao": "3.1.5",
-  "arquivo": "FlowStore-3.1.5.exe",
-  "tamanho": 29355947,
-  "sha256": "ff69f53f9ff8377e54f81cf116a41086f017606d9a8b935c4c82a8b923d5e759",
+  "versao": "3.1.6",
+  "arquivo": "FlowStore-3.1.6.exe",
+  "tamanho": 29442263,
+  "sha256": "45075729159cf0a9298eb1632eaed85f52e3a4ef4e86db43e83157b8ef072a84",
   "novidades": [
-    "Modo escuro: um clique no botão do menu troca de claro para escuro na hora. No caixa, o botão fica no alto da tela.",
-    "Entrada de nota em tela cheia, em três passos: Produtos, Pagamento, Conferir e confirmar. Antes de confirmar, o sistema mostra tudo o que vai acontecer.",
-    "Painel de estoque mais simples: Na loja mostra o que há na prateleira, o que está acabando e quanto vende por mês. Pelas notas mostra o estoque para o contador.",
-    "Etiquetas: 14 modelos para gôndola, produto e cartaz, também em folha A4, e a quantidade é digitada na própria lista.",
-    "Mensagens novas, mais claras: primeiro o que aconteceu, depois o que fazer.",
-    "Inscrição estadual com três opções: contribuinte, isento e não contribuinte, para clientes, fornecedores e a empresa.",
-    "Mais proteção: o histórico do estoque e das alterações não pode mais ser apagado por fora do sistema, e a tela do certificado permite deixá-lo só para o seu usuário do Windows."
+    "Pasta do sistema organizada: o que estava solto em C:\\SistemaLoja agora fica em seis pastas, e os backups ficam separados por mês. Quem já usa não precisa fazer nada: o sistema arruma sozinho quando a loja estiver fechada.",
+    "Assistente: às vezes a pergunta falhava por um erro no envio da chave. Corrigido."
   ]
 }
