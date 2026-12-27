@@ -1,10 +1,17 @@
 {
-  "versao": "3.1.3",
-  "arquivo": "FlowStore-3.1.3.exe",
-  "tamanho": 27086556,
-  "sha256": "660d6190f0011276e7f0f229a682a66a7eae2fa4de553c0a5af4fde7bd214ef1",
+  "versao": "3.1.4",
+  "arquivo": "FlowStore-3.1.4.exe",
+  "tamanho": 29145051,
+  "sha256": "cacdddf68b92abec3c7ddc439d7b13f6f6e99e41e17f0dec2790ad389c89f5a7",
   "novidades": [
-    "Promoções: tela nova em Preços, Promoções. Preço promocional, desconto em um grupo, leve 3 e pague 2, segunda unidade, combo e queima de estoque. Mostra o lucro antes de publicar e vai sozinha para os caixas. O caixa e o cupom mostram quanto o cliente economizou.",
-    "Alterar preços ficou mais simples: digite o preço novo na linha do produto e veja o lucro na hora. Mercado Livre e Shopee ficam na mesma tela, e o botão Gravar vira Enviar aos caixas. No menu, Enviar carga agora se chama Enviar preços."
+    "Caixa mais seguro: apertar F12 ou Enter duas vezes não conclui mais a venda sozinho, e o sistema avisa antes de você perder a contagem do caixa. Não dá mais para devolver duas vezes o mesmo item quando o servidor está fora.",
+    "Produto ou cliente excluído não trava mais o envio das vendas dos caixas. Se o servidor reiniciar, a retaguarda volta sozinha.",
+    "Backup de duas em duas horas. Para voltar a loja a um backup, use Restaurar backup, no menu Iniciar do servidor.",
+    "Conciliar banco: em Financeiro, importe o extrato do banco (arquivo OFX) e o sistema mostra o que já bate com as suas contas.",
+    "Cadastros novos: funcionários, grupos de clientes, transportadoras, categorias dentro de categorias, lugares na loja, contas e bancos, tipos de despesa e contas que se repetem.",
+    "Relatórios com folha nova para imprimir. Em Editar desenho você muda a folha do seu jeito. Mês a mês e Estoque físico e fiscal abrem bem mais rápido.",
+    "Escolha quais colunas aparecem em cada lista e arraste os títulos para mudar a ordem. O botão fica no canto direito dos títulos.",
+    "Em Alterar preços, Mudar vários de uma vez agora deixa escolher a categoria, a marca, o fornecedor ou o grupo ali mesmo. SPED Fiscal e SINTEGRA agora ficam no menu Fiscal.",
+    "Mais segurança: a cópia do backup no outro computador pode ficar protegida por um código (Configurações, Backup e atualização). A liberação de desconto vale só para a venda como ela estava. Senhas novas precisam de pelo menos 8 letras ou números, ou 10 para administrador."
   ]
 }
