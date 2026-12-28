@@ -1,11 +1,11 @@
 {
-  "versao": "3.1.13",
-  "arquivo": "FlowStore-3.1.13.exe",
-  "tamanho": 50092766,
-  "sha256": "d630805bbe50067aed75b231d5a2c36108ebb7308afe9b778380212d13724ce7",
+  "versao": "3.1.14",
+  "arquivo": "FlowStore-3.1.14.exe",
+  "tamanho": 50068605,
+  "sha256": "93c5470aa0e99d0c3edca3153bd39f6a6ff2e405cd8a4f3acb4ef69fa17ef203",
   "novidades": [
-    "Lista de falta: em Compras, veja o que está acabando e anote o que os clientes procuram e a loja não tem.",
-    "Cotação por e-mail: o sistema pede o preço aos fornecedores, lê as respostas e mostra quem faz mais barato. Você confere e envia o pedido.",
-    "Para usar a cotação, ligue o e-mail da loja em Compras, Cotação, E-mail da loja."
+    "Via da loja: venda no cartão, no Pix ou a prazo imprime mais um papel, para guardar. O da venda a prazo o cliente assina.",
+    "No ERP, a venda a prazo abre uma folha A4 para o cliente assinar. Ela fica também em Vendas, Vendas feitas.",
+    "Precisa imprimir de novo? Em Vendas do dia, no caixa, escolha a via do cliente ou a via da loja."
   ]
 }
