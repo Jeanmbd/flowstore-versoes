@@ -1,13 +1,11 @@
 {
-  "versao": "3.1.12",
-  "arquivo": "FlowStore-3.1.12.exe",
-  "tamanho": 49913293,
-  "sha256": "9113048e26a8fbc77a9344ca9ef7d1245c12f58e2cfea3988513404749f1402c",
+  "versao": "3.1.13",
+  "arquivo": "FlowStore-3.1.13.exe",
+  "tamanho": 50092766,
+  "sha256": "d630805bbe50067aed75b231d5a2c36108ebb7308afe9b778380212d13724ce7",
   "novidades": [
-    "Imposto dos produtos com nomes simples: o sistema sugere pela nota do fornecedor, e você acerta vários de uma vez.",
-    "Reforma tributária: a nota passa a mostrar IBS e CBS sozinha, nas datas do governo. Veja em Fiscal, Reforma tributária.",
-    "Tela de início limpa, com atalhos grandes e sem valores, para o computador que o cliente vê. Escolha em Configurações, Aparência e avisos.",
-    "Abas: a que falta salvar ganha uma bolinha laranja, e as paradas fecham sozinhas. \"Abrir de novo\" traz a tela de volta.",
-    "Importar produtos, arquivos do contador e extrato da maquininha: um passo de cada vez, em janelas menores."
+    "Lista de falta: em Compras, veja o que está acabando e anote o que os clientes procuram e a loja não tem.",
+    "Cotação por e-mail: o sistema pede o preço aos fornecedores, lê as respostas e mostra quem faz mais barato. Você confere e envia o pedido.",
+    "Para usar a cotação, ligue o e-mail da loja em Compras, Cotação, E-mail da loja."
   ]
 }
