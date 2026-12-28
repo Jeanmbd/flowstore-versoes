@@ -1,10 +1,13 @@
 {
-  "versao": "3.1.11",
-  "arquivo": "FlowStore-3.1.11.exe",
-  "tamanho": 49809868,
-  "sha256": "118c302f88327e215c8fb03e4079f5b3dec2aa8ca4d8451c79ae8b7ad71189a9",
+  "versao": "3.1.12",
+  "arquivo": "FlowStore-3.1.12.exe",
+  "tamanho": 49913293,
+  "sha256": "9113048e26a8fbc77a9344ca9ef7d1245c12f58e2cfea3988513404749f1402c",
   "novidades": [
-    "Rodapé: mostra se o servidor, a internet, o backup e as notas estão em ordem. Clique no que ganhar cor para resolver.",
-    "O nome da loja aparece inteiro no menu."
+    "Imposto dos produtos com nomes simples: o sistema sugere pela nota do fornecedor, e você acerta vários de uma vez.",
+    "Reforma tributária: a nota passa a mostrar IBS e CBS sozinha, nas datas do governo. Veja em Fiscal, Reforma tributária.",
+    "Tela de início limpa, com atalhos grandes e sem valores, para o computador que o cliente vê. Escolha em Configurações, Aparência e avisos.",
+    "Abas: a que falta salvar ganha uma bolinha laranja, e as paradas fecham sozinhas. \"Abrir de novo\" traz a tela de volta.",
+    "Importar produtos, arquivos do contador e extrato da maquininha: um passo de cada vez, em janelas menores."
   ]
 }
