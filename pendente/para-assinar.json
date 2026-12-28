@@ -1,19 +1,10 @@
 {
-  "versao": "3.1.8",
-  "arquivo": "FlowStore-3.1.8.exe",
-  "tamanho": 29770524,
-  "sha256": "ebde882966094784c1033434f56db9afec340ec2679450ad9f8169fa7e3e2279",
+  "versao": "3.1.9",
+  "arquivo": "FlowStore-3.1.9.exe",
+  "tamanho": 29820279,
+  "sha256": "034ea35f1786bd299b790e3c69ad3dde1d9e2c17a0c8fffdd84d5872d886d982",
   "novidades": [
-    "Caixa novo, em tela cheia: o nome do produto e o total aparecem grandes, para você e para o cliente, e as teclas ficam sempre à vista. As teclas de antes continuam iguais.",
-    "Com promoção no ar, o caixa livre mostra as ofertas de hoje, com o preço de antes e o de agora.",
-    "Receber: a nota sai sozinha no F12. A caixinha \"Emitir nota\" saiu. Para uma venda sem nota, aperte F11: pode pedir a senha de um gerente, e a venda fica anotada.",
-    "Telas do tamanho certo: o que é rápido abre em janela pequena, a ficha de um item abre ao lado da lista, e o que é grande usa a tela inteira.",
-    "Entrada de nota: se o fornecedor mudou a quantidade da caixa, o sistema pergunta quantas unidades vêm nela, para o estoque e o custo não saírem errados.",
-    "Preços: quando o preço normal muda, o de atacado muda junto, na mesma proporção.",
-    "Contar estoque: o mesmo produto não pode mais ser contado em duas contagens abertas.",
-    "Notas: uma nota com problema não segura mais as outras, e o sistema cancela sozinho a nota repetida da mesma venda, no prazo de 168 horas.",
-    "Devolução: venda que já teve devolução não pode mais ser cancelada. Venda a prazo devolvida desconta primeiro do que o cliente deve.",
-    "Restaurar backup ficou mais seguro: as vendas dos caixas voltam todas, e a numeração continua de onde parou.",
-    "E mais 30 acertos no caixa, nas contas, nos dados dos clientes e na venda pela internet."
+    "Assistente: agora dá para falar com ele, e a resposta também sai em voz. Botão Falar ou F4.",
+    "Assistente: anexe a foto, o PDF ou a planilha de uma lista e ele prepara o cadastro e os preços; com o XML, prepara a entrada da nota. Também prepara estoque, contas, clientes, promoções e cancelamentos. Nada é gravado sem você confirmar."
   ]
 }
