@@ -1,10 +1,10 @@
 {
-  "versao": "3.1.9",
-  "arquivo": "FlowStore-3.1.9.exe",
-  "tamanho": 29820279,
-  "sha256": "034ea35f1786bd299b790e3c69ad3dde1d9e2c17a0c8fffdd84d5872d886d982",
+  "versao": "3.1.10",
+  "arquivo": "FlowStore-3.1.10.exe",
+  "tamanho": 49697364,
+  "sha256": "475d9367e8ed4eaa42edc24951911e12f5dadb91ac81f5da3fe3913dcaec6713",
   "novidades": [
-    "Assistente: agora dá para falar com ele, e a resposta também sai em voz. Botão Falar ou F4.",
-    "Assistente: anexe a foto, o PDF ou a planilha de uma lista e ele prepara o cadastro e os preços; com o XML, prepara a entrada da nota. Também prepara estoque, contas, clientes, promoções e cancelamentos. Nada é gravado sem você confirmar."
+    "Assistente: agora fala com uma voz mais natural, de graça e feita no próprio computador.",
+    "Em Configurações, Assistente de IA, o botão Ouvir toca cada voz, para você escolher."
   ]
 }
