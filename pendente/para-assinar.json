@@ -1,10 +1,10 @@
 {
-  "versao": "3.1.10",
-  "arquivo": "FlowStore-3.1.10.exe",
-  "tamanho": 49697364,
-  "sha256": "475d9367e8ed4eaa42edc24951911e12f5dadb91ac81f5da3fe3913dcaec6713",
+  "versao": "3.1.11",
+  "arquivo": "FlowStore-3.1.11.exe",
+  "tamanho": 49809868,
+  "sha256": "118c302f88327e215c8fb03e4079f5b3dec2aa8ca4d8451c79ae8b7ad71189a9",
   "novidades": [
-    "Assistente: agora fala com uma voz mais natural, de graça e feita no próprio computador.",
-    "Em Configurações, Assistente de IA, o botão Ouvir toca cada voz, para você escolher."
+    "Rodapé: mostra se o servidor, a internet, o backup e as notas estão em ordem. Clique no que ganhar cor para resolver.",
+    "O nome da loja aparece inteiro no menu."
   ]
 }
