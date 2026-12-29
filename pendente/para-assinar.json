@@ -1,11 +1,11 @@
 {
-  "versao": "3.1.14",
-  "arquivo": "FlowStore-3.1.14.exe",
-  "tamanho": 50068605,
-  "sha256": "93c5470aa0e99d0c3edca3153bd39f6a6ff2e405cd8a4f3acb4ef69fa17ef203",
+  "versao": "3.1.15",
+  "arquivo": "FlowStore-3.1.15.exe",
+  "tamanho": 50076643,
+  "sha256": "873d6b8e11e225862e52b90d803876b18ae05169f57588316abf714272bae857",
   "novidades": [
-    "Via da loja: venda no cartão, no Pix ou a prazo imprime mais um papel, para guardar. O da venda a prazo o cliente assina.",
-    "No ERP, a venda a prazo abre uma folha A4 para o cliente assinar. Ela fica também em Vendas, Vendas feitas.",
-    "Precisa imprimir de novo? Em Vendas do dia, no caixa, escolha a via do cliente ou a via da loja."
+    "Arquivos fiscais: SPED Fiscal, SINTEGRA e o pacote do mês agora terminam no passo Enviar. Um clique manda o arquivo ao contador pelo e-mail da loja.",
+    "Precisa só dos XML das notas do mês? Use Exportar os XML, no SPED ou no SINTEGRA.",
+    "O SPED leva sozinho a conta de luz lançada em Despesas com a chave da nota. O SINTEGRA leva o estoque do último dia do mês."
   ]
 }
